@@ -33,3 +33,6 @@ For metadata please add an `info.yml` file with at least following content:
     distro: Debian
 
 __Note: The name MUST be the same as the folder name__
+
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
